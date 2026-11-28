@@ -6,6 +6,26 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 //
 // KAN-501 second pass, Beth's comment of 14:30: the first step is an expression of interest
 // about the topic or focus, and the student stays free to publish elsewhere.
+//
+// ISSUU embed, for when the first issue is published. Moved here from an HTML comment in the
+// markup on 28th November 2026 (KAN-501): an HTML comment in the template is served to the
+// public in the page source, and frontmatter comments are stripped by the build.
+//
+// Replace the .coming-soon block in the markup with the responsive embed below, swapping in
+// the real ISSUU document URL:
+//
+//   <div class="issuu-embed">
+//     <iframe
+//       src="https://e.issuu.com/embed.html?d=DOCUMENT_ID&u=USERNAME"
+//       title="SFRN Journal"
+//       allowfullscreen
+//       loading="lazy"
+//     ></iframe>
+//   </div>
+//
+// Matching CSS (add to the style block):
+//   .issuu-embed { position: relative; width: 100%; aspect-ratio: 4 / 3; }
+//   .issuu-embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; border-radius: var(--radius); }
 ---
 <BaseLayout
   title="Journal | Sixth Form Research Network"
@@ -52,25 +72,6 @@ import BaseLayout from '../layouts/BaseLayout.astro';
           </a>
         </div>
       </div>
-
-      <!--
-        ISSUU embed goes here when the first issue is published.
-        Replace the .coming-soon block above with the responsive embed below,
-        swapping in the real ISSUU document URL:
-
-        <div class="issuu-embed">
-          <iframe
-            src="https://e.issuu.com/embed.html?d=DOCUMENT_ID&u=USERNAME"
-            title="SFRN Journal"
-            allowfullscreen
-            loading="lazy"
-          ></iframe>
-        </div>
-
-        Matching CSS (add to the style block):
-        .issuu-embed { position: relative; width: 100%; aspect-ratio: 4 / 3; }
-        .issuu-embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; border-radius: var(--radius); }
-      -->
     </div>
   </section>
 </BaseLayout>
