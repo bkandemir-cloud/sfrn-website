@@ -15,8 +15,9 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 //      Beth's own description of an article now describes the later stage it belongs to;
 //   3. naming convention stated: first name, at most the initial of the surname, and the name
 //      of the school, agreed with the supervisor or teacher representing the student;
-//   4. parent or carer consent is sought ahead of publication. Said plainly, not limited to
-//      under-18s. BETH TO VET: say the word if you want it scoped to under-18s only;
+//   4. parent or carer consent. SETTLED by Beth's comment of 14:50 the same day: it is
+//      required for any student under 18 before their work is shared or published, so the
+//      sentence is now age-scoped and covers sharing as well as publication;
 //   5. the student-facing line stays and still points to the supervisor (card 1, last line);
 //   6. the student is free to publish elsewhere, which Beth has confirmed as correct, so the
 //      sentence in "Who owns the work?" stands as written.
@@ -24,10 +25,9 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 // the #guidelines section in the markup. Beth's words for it are "as soon as the guidelines are
 // available for the poster conference model and for the sharing and preparation of articles for
 // publication, they will be available by request here".
-// BETH TO VET: the button points at /contact/, which is the only working enquiry route we have
-// while the enquiries inbox is unset (it currently sends people to LinkedIn). The alternatives
-// are an inert button, a mailto: once hello@ exists, or a second short Microsoft form. Say which
-// and it is a one-line change.
+// SETTLED, Beth's comment of 14:50 on 28th November 2026: "Keep the contact directed through
+// LinkedIn." So the button points at /contact/, which sends people to LinkedIn, and no
+// enquiries inbox is set up for now. Do not change the destination to a mailto: without her.
 const faqs = [
   {
     // KAN-501: "Who can submit?" became "Who submits, and how?". The eligibility sentence is
@@ -149,12 +149,17 @@ const faqs = [
     // at most, the initial of the surname, as well as the name of the school, but this is
     // agreed with the supervisor or teacher representing that student". Read as first name
     // plus surname initial at most, so "A. Patel" style is the ceiling and a first name alone
-    // is the floor. Parent or carer consent is stated plainly, per the same comment.
+    // is the floor. Beth confirmed that reading at 14:50 on 28th November 2026, so the naming
+    // sentence is settled. The consent sentence changed in the same comment: "Parent or carer
+    // consent is going to be required for any under 18 student sharing their work", so it is
+    // now scoped to under-18s, says required rather than sought, and covers sharing as well as
+    // publication. BETH TO VET: whether "shared" is meant to reach an in-school poster
+    // conference as well as a cross-school one. The sentence as written does.
     q: 'How do you protect the student’s identity?',
     a: [
       'We correspond with you, not with the student, at every stage: that includes feedback, questions from our editorial board and anything to do with timing.',
       'Our convention when we publish is to name the student by their first name and, at most, the initial of their surname, alongside the name of their school or college. We agree that with you, as the teacher or supervisor representing the student, before anything appears.',
-      'Parent or carer consent is sought ahead of publication, and we ask for it through you rather than approaching a family ourselves.',
+      'Where a student is under 18, parent or carer consent is required before their work is shared or published, and we ask for it through you rather than approaching a family ourselves.',
       'Until a student’s work has been awarded and cleared for publication, we treat their identity as confidential.',
     ],
   },
