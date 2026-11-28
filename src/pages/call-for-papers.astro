@@ -1,22 +1,33 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 
+// KAN-501, 28th November 2026. Beth's reframe: submissions are colleague to colleague, so the
+// page now addresses the teacher or supervisor and not the student. All wording marked below as
+// a coordinator draft is new and needs vetting; her earlier sentences are kept wherever the
+// reframe left them standing, with pronoun changes only.
 const faqs = [
   {
-    q: 'Who can submit?',
+    // KAN-501: "Who can submit?" became "Who submits, and how?". The eligibility sentence is
+    // Beth's, with "you" changed to the student. The supervisor sentence below it is her
+    // KAN-510 wording turned round so that the supervisor is the sender rather than a referee.
+    // BETH TO VET: the whole card.
+    q: 'Who submits, and how?',
     a: [
-      'Any current Sixth Form student (Year 12 or Year 13), at any UK state or independent school or college, whether or not your school is already part of the Network.',
-      // Teacher/supervisor contact requirement from Beth (KAN-510). Phrasing by the
-      // coordinator agent: BETH TO VET.
-      'We do ask that you have a teacher or supervisor at your school or college who is aware that you are making the submission and who is happy to be contacted. Please supply an email address for this person when you submit.',
+      'Submissions come to us from a teacher or supervisor, on behalf of their student. We do not take submissions directly from students, and we do not correspond with students directly.',
+      'The student can be at any UK state or independent school or college, in Year 12 or Year 13, whether or not the school is already part of the Network.',
+      'Students: please speak to your teacher or supervisor, who can register your interest with us on your behalf.',
     ],
   },
   {
     // Opening paragraph supplied by Beth (KAN-510). Length line reworded by the
     // coordinator agent to carry her bracketed labels: BETH TO VET.
-    q: 'What can I submit?',
+    //
+    // KAN-501: "What can I submit?" became "What can be submitted?", and the second-person
+    // pronouns in her paragraph were turned to the third person so the card speaks to the
+    // supervisor. Her sentences are otherwise untouched. BETH TO VET: the pronoun changes.
+    q: 'What can be submitted?',
     a: [
-      'We publish articles: short, sharpened versions of a longer piece of research you have already carried out, such as an EPQ, Extended Essay or an independent project of your own. Your article should answer a specific research question or address a set title, so that a reader can see at once what you set out to find and what you concluded. Think of it as your original project refined and clipped to its essentials: the inquiry, the evidence and the argument.',
+      'We publish articles: short, sharpened versions of a longer piece of research a student has already carried out, such as an EPQ, Extended Essay or an independent project of their own. The article should answer a specific research question or address a set title, so that a reader can see at once what the student set out to find and what they concluded. Think of it as the original project refined and clipped to its essentials: the inquiry, the evidence and the argument.',
       'Articles should be roughly 1,500–4,000 words (completed project) or roughly 500–1,500 words (work in progress).',
     ],
   },
@@ -39,21 +50,63 @@ const faqs = [
     //   2. 'working toward' set as 'working towards', matching her own 'towards publication'
     //      and British English;
     //   3. commas added around 'for example'.
-    // Nothing else of her wording was altered. Note the FAQ renderer outputs plain text
-    // only, so 'get in touch' cannot be a link to /contact/ without changing the template.
-    // Also note the folded card no longer puts 'EPQ' in a heading, so a student scanning
-    // headings for 'EPQ' will not see one; the words are still in the body here and in
-    // 'What can I submit?'. Say the word if you want the heading widened.
-    q: 'Does my project have to be finished?',
+    //
+    // KAN-501: pronouns turned to the supervisor and the student. Her sentence "We will work
+    // with you so that progress towards publication could not affect the award of a
+    // qualification" is kept, and "you" now reads as the supervisor, which is true of the
+    // reframed route. The timing detail has moved to its own card below, so paragraph four
+    // of the old version is deleted here and said more fully there. BETH TO VET.
+    //
+    // Note the FAQ renderer outputs plain text only, so 'get in touch' cannot be a link to
+    // /contact/ without changing the template.
+    q: 'Does the project have to be finished?',
     a: [
       'No. There are two tracks, so a project doesn’t have to be finished to be worth sharing. Work in progress is warmly welcomed here, not treated as a lesser version of a finished article.',
-      'If you are submitting work in progress, please include a short reflective note on your findings so far and where you’re heading next.',
-      'Work in progress submissions should, in the first instance, be expressions of interest. We will work with you so that progress towards publication could not affect the award of a qualification if you are, for example, working towards an EPQ, Extended Essay or any other externally assessed research award. Please do get in touch if you have any questions about this.',
-      'We are consulting with examination boards to confirm acceptable time frames for publication for all submissions.',
+      'For work in progress, please include a short reflective note on the findings so far and where the student is heading next.',
+      'Work in progress submissions should, in the first instance, be expressions of interest. We will work with you so that progress towards publication could not affect the award of a qualification if a student is, for example, working towards an EPQ, Extended Essay or any other externally assessed research award. Please do get in touch if you have any questions about this.',
     ],
   },
   {
-    q: 'What citation style should I use?',
+    // KAN-501, new card, all coordinator wording from Beth's ticket: BETH TO VET.
+    // Her two conditions for assessed work are that the qualification has been awarded AND
+    // that the period for review and further moderation has ended. The second half of the
+    // card is her point about non-assessed research carrying more flexibility.
+    // The named boards are the two she says we are in consultation with. Do not add AQA's
+    // or Pearson's position to this card until it is in writing: see the replies log.
+    q: 'When can a student’s work be published?',
+    a: [
+      'For research submitted for a qualification, such as an EPQ, an Extended Essay or A-level coursework, we publish only once two things are true: the qualification has been awarded, and the period for review, appeal and any further moderation has ended. We are preparing guidelines on that timeline for EPQ qualifications, and we are in consultation with AQA and Pearson as we write them.',
+      'Where the research was not submitted for a qualification, there is more flexibility. An entry for a school essay competition, or an independent piece of work that sits outside a student’s programmes of study, can usually be published sooner. We agree the timing with the supervisor in every case, so that it fits what the student needs.',
+      'Nothing is published on a date we have not agreed with you.',
+    ],
+  },
+  {
+    // KAN-501, new card, all coordinator wording: BETH TO VET.
+    // Beth's instruction: "Make it clear that students will retain copyright for their work."
+    // The licence wording below is the minimum that lets SFRN publish while leaving the
+    // student owning the work. It is a legal-shaped sentence and she may want it checked.
+    q: 'Who owns the work?',
+    a: [
+      'The student does. Students retain copyright in their own research, and publishing with the SFRN Journal does not change that.',
+      'We ask only for permission to publish the article here and to keep it available to read. The student is free to use, develop or publish their work elsewhere afterwards.',
+      'An expression of interest commits nobody. A student can withdraw at any point before publication, through you.',
+    ],
+  },
+  {
+    // KAN-501, new card, all coordinator wording: BETH TO VET.
+    // Beth's instruction: "Communications should protect the identity of the student, and
+    // communication should go via the supervisor or the teacher." The default below is the
+    // cautious one (no identifying detail without written consent). Her answer to the
+    // open question about naming students on a published article will change this card.
+    q: 'How do you protect the student’s identity?',
+    a: [
+      'We correspond with you, not with the student, at every stage: that includes feedback, questions from our editorial board and anything to do with timing.',
+      'We publish no name, no school and no other identifying detail without written consent, given through you, from the student and, where the student is under 18, from a parent or carer.',
+      'Before any work is awarded and cleared for publication, we treat the student’s identity as confidential.',
+    ],
+  },
+  {
+    q: 'What citation style should be used?',
     a: 'We prefer APA-style in-text references and a reference list, but will also consider work formatted consistently in another major convention (Harvard, MLA or Chicago). Submissions with incomplete citations cannot be considered.',
   },
   {
@@ -63,12 +116,15 @@ const faqs = [
   },
   {
     // "Who reviews submissions?" and "When will I hear back?" combined (KAN-510).
+    // KAN-501: the response promise now names the supervisor as the person who hears back.
     q: 'Who reviews submissions, and when will I hear back?',
-    a: 'Submissions are read by a growing editorial board of researchers and educators from across the Network. We aim to respond to all those sharing submissions within 3 months.',
+    a: 'Submissions are read by a growing editorial board of researchers and educators from across the Network. We aim to respond to the submitting teacher or supervisor within 3 months.',
   },
   {
+    // KAN-501: "Your submission" became "the submission", as the card is now read by the
+    // supervisor rather than the student. Beth's wording otherwise.
     q: 'What feedback will I receive?',
-    a: 'Your submission will be traffic-lighted with suggestions about how you might edit or evolve your piece of writing in order for it to be published in the journal.',
+    a: 'The submission will be traffic-lighted with suggestions about how the piece of writing might be edited or evolved in order for it to be published in the journal.',
     // Grey box, matching the traffic light explainer that follows, at Beth's request (KAN-510).
     explainer: 'grey',
   },
@@ -83,7 +139,7 @@ const faqs = [
 ---
 <BaseLayout
   title="Call for Papers | Sixth Form Research Network"
-  description="The Sixth Form Research Network is inviting submissions for the first issue of our journal, planned for Summer 2027. Finished pieces and work in progress both welcome."
+  description="The Sixth Form Research Network is inviting submissions for the first issue of our journal, planned for Summer 2027. Teachers and supervisors submit on behalf of their students. Finished pieces and work in progress both welcome."
 >
   <section class="section page-head">
     <div class="container">
@@ -91,8 +147,8 @@ const faqs = [
       <h1>The first issue of the SFRN Journal</h1>
       <p class="lead">
         We&rsquo;re now inviting submissions for our first issue, planned for Summer 2027.
-        Whether you have a finished project or something still taking shape, there&rsquo;s a
-        place for your work here.
+        Submissions come to us from teachers and supervisors, on behalf of their students, and
+        we work with you to find the right moment to publish.
       </p>
       <div class="actions">
         <a class="btn btn-primary" href="#submit">
@@ -130,10 +186,11 @@ const faqs = [
   <section class="section section-navy" id="submit">
     <div class="container cta-strip">
       <div>
-        <h2>Ready to share?</h2>
+        <h2>Ready to share a student&rsquo;s work?</h2>
+        <p>The form is for teachers and supervisors. We will reply to you.</p>
       </div>
       <a class="btn btn-primary" href="https://forms.cloud.microsoft/e/iMUDyE6BE3" target="_blank" rel="noopener">
-        Submit your work
+        Submit on behalf of a student
       </a>
     </div>
   </section>
