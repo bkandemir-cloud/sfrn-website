@@ -5,17 +5,57 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 // page now addresses the teacher or supervisor and not the student. All wording marked below as
 // a coordinator draft is new and needs vetting; her earlier sentences are kept wherever the
 // reframe left them standing, with pronoun changes only.
+//
+// KAN-501 second pass, same day, Beth's comment of 14:30. Six instructions, all applied here:
+//   1. no exam board is named anywhere on the site, so "AQA and Pearson" in the publication
+//      timing card is now "the exam boards". Nothing else on the site named a board;
+//   2. the first step is an expression of interest about the topic or focus of the research in
+//      general terms, NOT the student's EPQ, coursework or research itself. New card "What do
+//      you need at this stage?" carries that, and "What can be submitted?" is retitled so that
+//      Beth's own description of an article now describes the later stage it belongs to;
+//   3. naming convention stated: first name, at most the initial of the surname, and the name
+//      of the school, agreed with the supervisor or teacher representing the student;
+//   4. parent or carer consent is sought ahead of publication. Said plainly, not limited to
+//      under-18s. BETH TO VET: say the word if you want it scoped to under-18s only;
+//   5. the student-facing line stays and still points to the supervisor (card 1, last line);
+//   6. the student is free to publish elsewhere, which Beth has confirmed as correct, so the
+//      sentence in "Who owns the work?" stands as written.
+// A placeholder guidelines-request panel is added below the cards, per the same comment: see
+// the #guidelines section in the markup. Beth's words for it are "as soon as the guidelines are
+// available for the poster conference model and for the sharing and preparation of articles for
+// publication, they will be available by request here".
+// BETH TO VET: the button points at /contact/, which is the only working enquiry route we have
+// while the enquiries inbox is unset (it currently sends people to LinkedIn). The alternatives
+// are an inert button, a mailto: once hello@ exists, or a second short Microsoft form. Say which
+// and it is a one-line change.
 const faqs = [
   {
     // KAN-501: "Who can submit?" became "Who submits, and how?". The eligibility sentence is
+    // KAN-501 second pass: paragraph two is new, and the student-facing line at the end stays
+    // at Beth's instruction, still pointing the student to their own supervisor.
     // Beth's, with "you" changed to the student. The supervisor sentence below it is her
     // KAN-510 wording turned round so that the supervisor is the sender rather than a referee.
     // BETH TO VET: the whole card.
     q: 'Who submits, and how?',
     a: [
       'Submissions come to us from a teacher or supervisor, on behalf of their student. We do not take submissions directly from students, and we do not correspond with students directly.',
+      'The first step is an expression of interest rather than a piece of work. You tell us the topic or focus of the research in general terms, and we take the next steps together from there.',
       'The student can be at any UK state or independent school or college, in Year 12 or Year 13, whether or not the school is already part of the Network.',
       'Students: please speak to your teacher or supervisor, who can register your interest with us on your behalf.',
+    ],
+  },
+  {
+    // KAN-501 second pass, new card, all coordinator wording: BETH TO VET.
+    // Beth's instruction: "reframe a little bit more so you're not sharing the student's EPQ
+    // work or research. Initially, it is very much about expressing an interest and sharing
+    // the topic or the focus of the research in more general terms."
+    // Paragraph two is the malpractice guard stated as plainly as it can be put on a public
+    // page: we do not want live coursework sent to us at all.
+    q: 'What do you need at this stage?',
+    a: [
+      'Very little, and nothing confidential. An expression of interest tells us the topic or focus of the research in general terms: the area of inquiry, broadly what the student set out to find out, and the stage they have reached.',
+      'We do not ask for the coursework, a draft or the research itself, and please do not send it to us. Work that a student has submitted, or will submit, for a qualification should stay with the school while it is still live.',
+      'If the research looks like a good fit, we will talk with you about what might come next and when. An article is only prepared once the timing is clear and you are happy with it.',
     ],
   },
   {
@@ -25,7 +65,12 @@ const faqs = [
     // KAN-501: "What can I submit?" became "What can be submitted?", and the second-person
     // pronouns in her paragraph were turned to the third person so the card speaks to the
     // supervisor. Her sentences are otherwise untouched. BETH TO VET: the pronoun changes.
-    q: 'What can be submitted?',
+    //
+    // KAN-501 second pass: retitled again to "What does a published article look like?". The
+    // heading is the only change; Beth's description of an article is untouched. The point of
+    // the retitle is that this card no longer reads as an instruction to send work in, which
+    // the expression-of-interest reframe rules out at the first stage.
+    q: 'What does a published article look like?',
     a: [
       'We publish articles: short, sharpened versions of a longer piece of research a student has already carried out, such as an EPQ, Extended Essay or an independent project of their own. The article should answer a specific research question or address a set title, so that a reader can see at once what the student set out to find and what they concluded. Think of it as the original project refined and clipped to its essentials: the inquiry, the evidence and the argument.',
       'Articles should be roughly 1,500–4,000 words (completed project) or roughly 500–1,500 words (work in progress).',
@@ -71,11 +116,13 @@ const faqs = [
     // Her two conditions for assessed work are that the qualification has been awarded AND
     // that the period for review and further moderation has ended. The second half of the
     // card is her point about non-assessed research carrying more flexibility.
-    // The named boards are the two she says we are in consultation with. Do not add AQA's
-    // or Pearson's position to this card until it is in writing: see the replies log.
+    // KAN-501 second pass: Beth's instruction is that no board is named on the website, so
+    // this reads "the exam boards". AQA and Pearson are still named in the letters and in the
+    // guidelines document, which are not public. Do not put a board's position on this page
+    // until it is in writing: see the replies log.
     q: 'When can a student’s work be published?',
     a: [
-      'For research submitted for a qualification, such as an EPQ, an Extended Essay or A-level coursework, we publish only once two things are true: the qualification has been awarded, and the period for review, appeal and any further moderation has ended. We are preparing guidelines on that timeline for EPQ qualifications, and we are in consultation with AQA and Pearson as we write them.',
+      'For research submitted for a qualification, such as an EPQ, an Extended Essay or A-level coursework, we publish only once two things are true: the qualification has been awarded, and the period for review, appeal and any further moderation has ended. We are preparing guidelines on that timeline for EPQ qualifications, and we are in consultation with the exam boards as we write them.',
       'Where the research was not submitted for a qualification, there is more flexibility. An entry for a school essay competition, or an independent piece of work that sits outside a student’s programmes of study, can usually be published sooner. We agree the timing with the supervisor in every case, so that it fits what the student needs.',
       'Nothing is published on a date we have not agreed with you.',
     ],
@@ -95,14 +142,20 @@ const faqs = [
   {
     // KAN-501, new card, all coordinator wording: BETH TO VET.
     // Beth's instruction: "Communications should protect the identity of the student, and
-    // communication should go via the supervisor or the teacher." The default below is the
-    // cautious one (no identifying detail without written consent). Her answer to the
-    // open question about naming students on a published article will change this card.
+    // communication should go via the supervisor or the teacher."
+    //
+    // KAN-501 second pass: her naming convention replaces the blanket "no name, no school"
+    // default I had drafted. Her words: "our convention is to publish the student's name and,
+    // at most, the initial of the surname, as well as the name of the school, but this is
+    // agreed with the supervisor or teacher representing that student". Read as first name
+    // plus surname initial at most, so "A. Patel" style is the ceiling and a first name alone
+    // is the floor. Parent or carer consent is stated plainly, per the same comment.
     q: 'How do you protect the student’s identity?',
     a: [
       'We correspond with you, not with the student, at every stage: that includes feedback, questions from our editorial board and anything to do with timing.',
-      'We publish no name, no school and no other identifying detail without written consent, given through you, from the student and, where the student is under 18, from a parent or carer.',
-      'Before any work is awarded and cleared for publication, we treat the student’s identity as confidential.',
+      'Our convention when we publish is to name the student by their first name and, at most, the initial of their surname, alongside the name of their school or college. We agree that with you, as the teacher or supervisor representing the student, before anything appears.',
+      'Parent or carer consent is sought ahead of publication, and we ask for it through you rather than approaching a family ourselves.',
+      'Until a student’s work has been awarded and cleared for publication, we treat their identity as confidential.',
     ],
   },
   {
@@ -139,7 +192,7 @@ const faqs = [
 ---
 <BaseLayout
   title="Call for Papers | Sixth Form Research Network"
-  description="The Sixth Form Research Network is inviting submissions for the first issue of our journal, planned for Summer 2027. Teachers and supervisors submit on behalf of their students. Finished pieces and work in progress both welcome."
+  description="The Sixth Form Research Network is inviting expressions of interest for the first issue of our journal, planned for Summer 2027. Teachers and supervisors get in touch on behalf of their students. Finished pieces and work in progress both welcome."
 >
   <section class="section page-head">
     <div class="container">
@@ -147,8 +200,9 @@ const faqs = [
       <h1>The first issue of the SFRN Journal</h1>
       <p class="lead">
         We&rsquo;re now inviting submissions for our first issue, planned for Summer 2027.
-        Submissions come to us from teachers and supervisors, on behalf of their students, and
-        we work with you to find the right moment to publish.
+        Teachers and supervisors get in touch on behalf of their students, telling us the topic
+        or focus of the research in general terms, and we work with you from there to find the
+        right moment to publish.
       </p>
       <div class="actions">
         <a class="btn btn-primary" href="#submit">
@@ -183,14 +237,33 @@ const faqs = [
     </div>
   </section>
 
+  <section class="section section-tight" id="guidelines">
+    <div class="container">
+      <div class="guidelines-panel">
+        <h2>Guidelines</h2>
+        <p>
+          We are preparing two sets of guidelines: one for the poster conference model, and one
+          for the sharing and preparation of articles for publication. As soon as they are
+          available, they will be available here by request.
+        </p>
+        <a class="btn btn-secondary" href="/contact/">
+          Request the guidelines
+        </a>
+      </div>
+    </div>
+  </section>
+
   <section class="section section-navy" id="submit">
     <div class="container cta-strip">
       <div>
-        <h2>Ready to share a student&rsquo;s work?</h2>
-        <p>The form is for teachers and supervisors. We will reply to you.</p>
+        <h2>Ready to tell us about a student&rsquo;s research?</h2>
+        <p>
+          The form is for teachers and supervisors, and it asks for the topic or focus, not the
+          work itself. We will reply to you.
+        </p>
       </div>
       <a class="btn btn-primary" href="https://forms.cloud.microsoft/e/iMUDyE6BE3" target="_blank" rel="noopener">
-        Submit on behalf of a student
+        Register an interest
       </a>
     </div>
   </section>
@@ -243,4 +316,16 @@ const faqs = [
   }
   .cta-strip h2 { margin-bottom: 0.3rem; }
   .cta-strip p { margin: 0; }
+
+  .section-tight { padding-top: 0; }
+  .guidelines-panel {
+    max-width: 44rem;
+    padding: 1.8rem;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--teal-tint);
+  }
+  .guidelines-panel h2 { margin-bottom: 0.5rem; }
+  .guidelines-panel p { color: var(--muted); }
+  .guidelines-panel .btn { margin-top: 0.4rem; }
 </style>
